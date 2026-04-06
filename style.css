@@ -1,0 +1,56 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+background-color: beige;
+}
+#formvalidation{
+    border:5px solid black;
+    width:25vw;
+    height:5hw;
+    box-shadow:10px 10px 2px grey;
+    display:grid;
+    margin:auto;
+    padding:10px;
+    display:flex;
+    flex-direction: column;
+    border-radius: 30px;
+    margin-top: 20px;
+    
+}
+input{
+    height:30px;
+    border-radius:20px;
+    width:250px;
+    border:none;
+    box-shadow: 3px 1px 3px grey;
+    margin-bottom: 7px;
+}
+h1{
+    text-align: center;
+    margin-top:10px;
+}
+.formgrp{
+    padding:20px;
+
+}
+button{
+    display:grid;
+    width:100px;
+    border-radius:20px;
+    margin:50px;
+    padding:10px;
+    text-align:center;
+    cursor:pointer;
+    background-color:red;
+    
+}
+body{
+    display:grid;
+}
+label{
+    padding:10px;
+}
+span{
+    color:red;
+}
